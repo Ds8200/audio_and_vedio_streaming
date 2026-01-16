@@ -1,0 +1,86 @@
+/**
+ * Controls Styles
+ */
+
+.controls {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  z-index: 200;
+
+  button {
+    padding: 15px;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    min-width: 56px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+
+    &:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+
+  .btn-mute {
+    background: #f44336;
+    color: white;
+
+    &.active {
+      background: #4caf50;
+    }
+  }
+
+  .btn-video {
+    background: #2196f3;
+    color: white;
+
+    &.active {
+      background: #4caf50;
+    }
+  }
+
+  .btn-leave {
+    background: #ff5722;
+    color: white;
+
+    &:hover {
+      background: #e64a19;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .controls {
+    padding: 10px;
+    gap: 10px;
+
+    button {
+      padding: 12px;
+      font-size: 20px;
+      width: 50px;
+      height: 50px;
+      min-width: 50px;
+    }
+  }
+}

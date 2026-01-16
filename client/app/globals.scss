@@ -1,0 +1,79 @@
+/**
+ * Global Styles - עיצוב גלובלי
+ */
+
+/* ===============================================
+   Reset וסגנון בסיסי
+   =============================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  text-align: right;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ===============================================
+   Scrollbar Styling
+   =============================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+
+  &:hover {
+    background: #555;
+  }
+}
+
+/* ===============================================
+   Utility Classes
+   =============================================== */
+
+.hidden {
+  display: none !important;
+}
+
+.error-message {
+  color: #f44336;
+  font-size: 14px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.no-users {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}

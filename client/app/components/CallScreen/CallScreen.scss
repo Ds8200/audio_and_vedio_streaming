@@ -1,0 +1,12 @@
+/**
+ * CallScreen Styles
+ */
+
+.call-screen {
+  min-height: 100vh;
+  padding: 10px;
+
+  &.hidden {
+    display: none;
+  }
+}
